@@ -1,0 +1,2 @@
+# WeChat_auto_robot
+这是一个用于微信自动发信息的Python脚本
